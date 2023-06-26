@@ -1,9 +1,9 @@
-|Sl.no|Name|qty|image|
-|-|----|----|---|
-|01|**Nuts and Bolts**|-|![image](https://github.com/E-Div-Evensem2023/e01repo/assets/131536871/880ddf2c-141f-46f9-851e-3c30374d5e86)|
-|02|**Arudino Mega**|1|![image](https://github.com/E-Div-Evensem2023/e01repo/assets/131536871/db286318-a61a-4db1-8b3a-137f8709204f)|
-|03|**Motor Driver** |1|![image](https://github.com/E-Div-Evensem2023/e01repo/assets/131536871/142b5201-6193-4b57-b64d-bd394d5d82f7)|
-|04 |**Servo Motor**  |1|![image](https://github.com/E-Div-Evensem2023/e01repo/assets/131536871/29854858-5cbf-4def-a559-97d4ecac743e)|
-|06|**wires** |-|![image](https://github.com/E-Div-Evensem2023/e01repo/assets/131536871/ed915597-78f2-44ce-ad47-cd965931717e)|
-|07|**Spring**|1|![image](https://github.com/E-Div-Evensem2023/e01repo/assets/131536871/5eae292f-4a38-4c10-9878-eb3d9df8c9a1)|
-|08|**Foam board**|1|![image](https://github.com/E-Div-Evensem2023/e01repo/assets/131536871/0dd03bf6-ac71-4b8d-9753-7fc80961d271)|
+|SI NO.| NAME | IMAGEs|
+|----|---|---|
+|01| Ardudino Uno|![image](https://github.com/E-Div-Evensem2023/e01repo/assets/131536871/6a9ffb2a-e66f-4af7-9ed4-75607273f272)|
+|02| Nuts and bolts| ![image](https://github.com/E-Div-Evensem2023/e01repo/assets/131536871/1e3368fc-e69c-45d7-aa76-005ebd5a0901)|
+|03| Servo motor | ![image](https://github.com/E-Div-Evensem2023/e01repo/assets/131536871/33421986-0b54-4ea2-9ca6-4b58009e56e4)|
+|04|CNC shield|![image](https://github.com/E-Div-Evensem2023/e01repo/assets/131536871/a3f24fc5-0ea6-4e81-9c94-9601d0879fab)|
+|05| Stepper motor|![image](https://github.com/E-Div-Evensem2023/e01repo/assets/131536871/c38fb504-5676-427b-896b-dccc06b43bf9)|
+|06| Belt pulley and Timing belt|![WhatsApp Image 2023-06-26 at 10 22 56](https://github.com/E-Div-Evensem2023/e01repo/assets/131536871/5139cd40-435f-4c27-810b-c1b91daa1295)|
+|07| Stepper motor driver|![image](https://github.com/E-Div-Evensem2023/e01repo/assets/131536871/20888075-af9f-4686-bd5a-a2e7cac11022)|
