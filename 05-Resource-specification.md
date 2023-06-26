@@ -1,9 +1,9 @@
 |Sl.no|Name|qty|image|
-|----|---|---|---|
+|-|----|----|---|
 |01|Nuts and Bolts|-| <img src=""height=100px width=100px>|
 |02|Arudino|1||
 |03|Motor Driver |1|<img src=""height=100px width=100px>|
-|04 | Servo Motor  |1|<img src=""height=100px width=100px>|
+|04 | Servo Motor  |1|
 |05|pen  |1|<img src=""height=100px width=100px>|
 |06|wires  |-|<img src=""height=100px width=100px>|
 |07|Spring|1||
