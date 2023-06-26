@@ -7,4 +7,4 @@
 |05|pen  |1|<img src=""height=100px width=100px>|
 |06|wires  |-|<img src=""height=100px width=100px>|
 |07|Spring|1||
-|08|Foam board||
+|08|Foam board|1||
